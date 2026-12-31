@@ -1,0 +1,176 @@
+---
+title: "研究内容梳理"
+summary: ""
+date: "2026-12-31"
+draft: false
+tags:
+  - RTL
+---
+
+## RTL 代码生成（RTL Code Generation）
+如何将自然语言需求、设计文档或者其他形式的程序转换成正确、可综合的 RTL 代码。
+
+**子方向：**
+- **Text-to-RTL**：自然语言生成 Verilog。
+- **Spec-to-RTL**：根据设计规格说明书生成 RTL。
+- **C/C++-to-RTL**：高层次综合与代码转换。
+- **RTL Completion**：硬件代码补全。
+- **Repository-Level Generation**：仓库级、多模块代码生成。
+- **Agentic RTL Generation**：利用智能体结合编译器、仿真器进行迭代生成。
+- **Multimodal RTL Generation**：根据时序图、电路图、状态机图生成代码。
+## 测试平台自动生成（Testbench Generation）
+如给定一个 FIFO 模块，自动生成能够验证它的 SystemVerilog Testbench。
+**子方向：**
+
+| 子方向                        | 研究内容          |
+| -------------------------- | ------------- |
+| Stimulus Generation        | 测试输入激励生成      |
+| Test Oracle Generation     | 预期结果与正确性判断生成  |
+| Coverage-Guided Testing    | 覆盖率引导测试       |
+| Constrained Random Testing | 约束随机测试        |
+| UVM Generation             | 自动生成 UVM 验证环境 |
+| Regression Testing         | 回归测试          |
+| Mutation Testing           | 变异测试          |
+| Test Prioritization        | 测试用例优先级排序     |
+| Test Minimization          | 测试用例最小化       |
+## SystemVerilog 断言生成（SVA Generation）
+SVA 指 SystemVerilog Assertions，主要用于描述硬件系统应当满足的性质。
+
+**子方向：**
+- Natural Language to SVA
+- RTL to SVA
+- Specification to SVA
+- Assertion Mining
+- Assertion Repair
+- Assertion Coverage
+- Assertion Simplification
+- Assertion Quality Evaluation
+- Cross-Module Assertion Generation
+## 缺陷检测与故障定位（Bug Detection & Fault Localization）
+对应传统软件工程中的静态分析、缺陷预测和故障定位。
+
+**子方向：**
+- Static Analysis
+- AST / CFG / DFG Analysis
+- Graph Neural Networks
+- Spectrum-Based Fault Localization
+- Dynamic Slicing
+- LLM-Based Bug Detection
+- Waveform-Based Debugging
+- Neuro-Symbolic Analysis
+## 自动程序修复（Automated Program Repair，APR）
+
+**子方向：**
+- Search-Based RTL Repair
+- Template-Based RTL Repair
+- LLM-Based RTL Repair
+- Agent-Based RTL Repair
+- Syntax Error Repair
+- Functional Bug Repair
+- Timing Bug Repair
+- Multi-Module Repair
+- Specification-Guided Repair
+- Formal Verification-Guided Repair
+## 代码理解与软件维护（Code Understanding & Maintenance）
+
+**子方向：**
+
+| 子方向                       | 研究内容       |
+| ------------------------- | ---------- |
+| RTL Summarization         | 代码摘要生成     |
+| RTL Documentation         | 自动生成设计文档   |
+| Code Search               | 硬件代码搜索     |
+| Code Clone Detection      | 硬件代码克隆检测   |
+| Code Review               | 自动代码审查     |
+| Refactoring               | RTL 重构     |
+| Change Impact Analysis    | 变更影响分析     |
+| Code Translation          | HDL 语言转换   |
+| Requirements Traceability | 需求与实现的可追溯性 |
+| Repository Understanding  | 仓库级代码理解    |
+| Technical Debt            | 硬件设计技术债务   |
+## 形式化验证（Formal Verification）
+传统 EDA 和形式化方法中的核心领域，主要研究如何通过数学方法验证硬件设计是否满足规定的性质。
+
+**子方向：**
+- Model Checking
+- Bounded Model Checking
+- Equivalence Checking
+- Symbolic Execution
+- Theorem Proving
+- Invariant Generation
+- Counterexample Analysis
+- Property Verification
+- Assume-Guarantee Reasoning
+## RTL 优化（RTL Optimization）
+主要研究如何在保证功能正确的前提下，优化硬件实现。
+核心指标是 **PPA**。
+- **Power**：功耗
+- **Performance**：性能
+- **Area**：面积
+
+**子方向：**
+- PPA-Aware RTL Generation
+- RTL Rewriting
+- Logic Optimization
+- Pipeline Optimization
+- Resource Sharing
+- Bit-width Optimization
+- Design Space Exploration
+- Multi-Objective Optimization
+- Synthesis-Guided Optimization
+## Verilog 编译器与 EDA 工具测试（Compiler Testing）
+研究对象是处理 Verilog/SystemVerilog 的工具本身。
+
+**子方向：**
+- Compiler Fuzzing
+- Differential Testing
+- Metamorphic Testing
+- Random Program Generation
+- Test Case Reduction
+- Semantic Equivalence Testing
+- Simulator Consistency Testing
+- Synthesis Correctness Validation
+## 数据集、基准与实证研究（Benchmark & Empirical Study）
+| Benchmark 类型               | 研究目标       |
+| -------------------------- | ---------- |
+| RTL Generation Benchmark   | 代码生成能力     |
+| RTL Repair Benchmark       | 自动修复能力     |
+| RTL Debugging Benchmark    | 调试能力       |
+| Testbench Benchmark        | 测试生成能力     |
+| SVA Benchmark              | 断言生成能力     |
+| Repository-Level Benchmark | 仓库级开发能力    |
+| PPA Benchmark              | 硬件优化能力     |
+| Multimodal Benchmark       | 电路图与波形理解能力 |
+
+## 从软件工程角度选择研究方向
+| 传统软件工程                   | 对应的 Verilog/SV 研究                  |
+| ------------------------ | ---------------------------------- |
+| Code Generation          | RTL Generation                     |
+| Unit Test Generation     | Testbench Generation               |
+| Test Oracle Generation   | Checker / Scoreboard Generation    |
+| Automated Program Repair | RTL Repair                         |
+| Fault Localization       | RTL Fault Localization             |
+| Mutation Testing         | RTL Mutation Testing               |
+| Program Analysis         | RTL Static Analysis                |
+| Program Slicing          | Signal Dependency Slicing          |
+| Compiler Testing         | HDL Compiler Testing               |
+| Code Summarization       | RTL Summarization                  |
+| Specification Mining     | Assertion Mining                   |
+| Regression Testing       | Hardware Regression Testing        |
+| Software Evolution       | RTL Evolution                      |
+| Code Review              | RTL Code Review                    |
+| Requirements Engineering | Hardware Specification Engineering |
+| SWE Agent                | Hardware Engineering Agent         |
+| SWE-bench                | Repository-Level RTL Benchmark     |
+## 可以考虑的投稿会议
+|领域|代表性会议|
+|---|---|
+|软件工程|ICSE、FSE、ASE、ISSTA|
+|软件测试|ISSTA、ICST、ASE|
+|实证软件工程|MSR、ESEM|
+|程序设计语言|PLDI、POPL、OOPSLA|
+|电子设计自动化|DAC、ICCAD、DATE、ASP-DAC|
+|形式化验证|CAV、FMCAD、TACAS|
+|计算机体系结构|ASPLOS、ISCA、MICRO、HPCA|
+|人工智能|NeurIPS、ICML、ICLR、AAAI|
+|硬件验证|DVCon|
